@@ -34,3 +34,4 @@ markdown_extensions:
 nav:
   - Home: index.md
   - Project Management: project_management.md
+  - Critical Review: critical_review.md
