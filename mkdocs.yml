@@ -1,1 +1,36 @@
+site_name: Project Management & Controls
+site_url: https://chris-simplexityanalysis.github.io/pds-builder-ideas/
+repo_url: https://github.com/Chris-SimplexityAnalysis/pds-builder-ideas
+repo_name: Chris-SimplexityAnalysis/pds-builder-ideas
+edit_uri: edit/main/docs/
 
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.action.edit
+    - content.action.view
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: teal
+
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+nav:
+  - Home: index.md
+  - Project Management: project_management.md
